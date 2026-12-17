@@ -1,0 +1,37 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+ENV/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Conjuntos de datos y modelos pesados
+datasets/
+*.tsv
+*.csv
+*.npz
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.bin
+
+# Caché de HuggingFace / spaCy / NLTK
+.cache/
+huggingface/
+nltk_data/
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
